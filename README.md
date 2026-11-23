@@ -5,6 +5,11 @@
 &gt; **Faculdade de Tecnologia de Franca "Dr. Thomaz Novelino" — Fatec Franca / Centro Paula Souza**
 
 ---
+## Vídeo Explicativo 
+
+**Link Youtube:** [https://youtu.be/JwFxlAbhAPs](https://youtu.be/JwFxlAbhAPs)
+
+---
 
 ## 🌐 Acesso à Aplicação em Nuvem (Produção)
 
